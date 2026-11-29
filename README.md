@@ -1,19 +1,17 @@
 ## About Me
 
-Hi! I'm **Hasnae Aqajjef**, a Computer Engineering student at **ENSA Khouribga**, interested in Software Engineering and Full-Stack Development.
+Hi! I'm **Hasnae Aqajjef**, a final-year Computer Engineering student at **ENSA Khouribga**, passionate about building and testing reliable web applications.
 
-I'm passionate about designing and developing web applications, solving problems, and exploring new technologies. I'm continuously improving my skills through academic projects, personal projects, and hands-on practice.
+I work across the whole software lifecycle: **developing** full-stack applications, **testing** them to ensure their quality, and **automating** their build and deployment with CI/CD.
 
-My interests include:
-- **Software Engineering:** software design, architecture, and application development.
-- **Full-Stack Development:** building interactive frontends and functional backends.
-- **Databases:** database design, data management, and SQL.
-- **Programming:** object-oriented programming, algorithms, and problem-solving.
-- **Tools & Technologies:** Git, GitHub, and modern development frameworks.
+- **Full-Stack Development:** REST APIs with Spring Boot and NestJS, interfaces with React and TypeScript.
+- **QA & Testing:** test case design, functional, API and security testing, bug reporting and root cause analysis.
+- **Test Automation:** Postman / Newman, Selenium + JUnit 5 (Page Object Model).
+- **CI/CD & DevOps:** Jenkins pipelines, Docker / Docker Compose, Kubernetes basics, SonarQube.
 
-I'm always eager to learn, take on new challenges, and turn ideas into practical applications. My goal is to become a skilled software engineer and contribute to meaningful projects.
+🚀 **Featured project:** [ElectroLink](https://github.com/hasnaeaqe/ElectroLink) – a full-stack product catalog (Spring Boot, React, PostgreSQL, JWT) with a complete QA campaign: 39 test cases, 9 bugs analyzed, and automated API tests run by Jenkins on every push.
 
-I'm open to collaboration, internships, and opportunities to learn and grow as a developer.
+🎯 **Currently looking for a PFE internship (4–6 months) starting February 2027** in Software Development, QA or DevOps.
 
 
 ##  Socials:
@@ -44,6 +42,15 @@ I'm open to collaboration, internships, and opportunities to learn and grow as a
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 
 ##  GitHub Stats
 
